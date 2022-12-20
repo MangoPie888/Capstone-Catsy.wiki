@@ -17,6 +17,6 @@
 *  Adding a product to the shopping cart. (POST)
    * Registered users and unregistered users both are allowed to add items to the shopping carts with the correct quantity and set the default value as 1.
 *  Updating the shopping cart. (UPDATE)
-   Users can update the number of items in their shopping cart
+   * Users can update the number of items in their shopping cart
 *  Deleting a product from the cart. (DELETE)
-   Users can delete any products in the shopping cart by clicking the "remove" button.
+   * Users can delete any products in the shopping cart by clicking the "remove" button.
