@@ -27,8 +27,15 @@ While on any page of the site:
 - I can log out of my account and be redirected to the home page.
 ***
 ## Product Listings
-As an unregistered user, I want to be able to see products listed on the homepage, and when I clicked the product, I'd like to be led to the product detail page.
-As a registered user, I want to be able to see products listed on the homepage, and when I clicked the product, I'd like to be led to the product detail page and be able to purchase the item. At the same time, if I have some product that I want to sell, I'd like to have a place where I can list my product and sell them.
+As an unregistered user: 
+- I want to be able to see products listed on the homepage.
+- When I clicked the product, I'd like to be led to the product detail page.
+As a registered user: 
+- I want to be able to see products listed on the homepage.
+- When I clicked the product, I'd like to be led to the product detail page and be able to purchase the item. 
+- At the same time, if I have some product that I want to sell, I'd like to have a place where I can list my product and sell them.
 
 ## Shopping Carts
-As a registered user, I'd like to have a displaced shopping cart where I can add items with different quantities and purchase them.  
+As a registered user: 
+- I'd like to have a displaced shopping cart where I can add items with different quantities.
+- I also can purchase the items I added to the cart.  
