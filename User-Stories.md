@@ -30,6 +30,7 @@ While on any page of the site:
 As an unregistered user: 
 - I want to be able to see products listed on the homepage.
 - When I clicked the product, I'd like to be led to the product detail page.
+
 As a registered user: 
 - I want to be able to see products listed on the homepage.
 - When I clicked the product, I'd like to be led to the product detail page and be able to purchase the item. 
