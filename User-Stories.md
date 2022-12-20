@@ -38,4 +38,6 @@ As a registered user:
 ## Shopping Carts
 As a registered user: 
 - I'd like to have a displaced shopping cart where I can add items with different quantities.
+- I can change the quantities of items.
+- If I don't want the items, I want to have the access to delete or remove the item from the shopping cart.
 - I also can purchase the items I added to the cart.  
