@@ -1,10 +1,10 @@
-## New account creation, log in, log out, and guest/demo login
-      * Users can sign up, log in, and log out.
-      * Users can use a demo login to try the site.
-      * Users can't use certain features without logging 
+## 1 New account creation, log in, log out, and guest/demo login
+* Users can sign up, log in, and log out.
+* Users can use a demo login to try the site.
+* Users can't use certain features without logging 
 ***
 
-## Product Listings
+## 2 Product Listings
 * Display all products. (GET)
   * All the products should be displayed on the home page.
 * Display specific product detail. (GET)
@@ -17,7 +17,7 @@
   * Registered users are able to delete their products and the product that has been deleted will no longer show on the homepage.
 
 ***
-## Shopping Cart
+## 3 Shopping Cart
 *  Display all products. (GET)
    * All products that have been added to the shopping cart should display on the shopping cart page with the correct quantity.
 *  Adding a product to the shopping cart. (POST)
@@ -29,7 +29,7 @@
 
 ***
 
-## Reviews
+## 4 Reviews
 *  Display reviews. (GET)
    * All the reviews will be displayed under a specific product.
 *  Writing reviews. (POST)
@@ -40,7 +40,7 @@
    * Users are able to delete their own reviews.
 
 ***
-## Search
+## 5 Search
 *  Display search bar. (GET)
    * A functional search bar will be displayed on the homepage.
 *  Searching. (POST)
@@ -55,4 +55,4 @@
 
 ***
 ## Bonus: Categories
-* Products will be sort into different categories and users are be able to search different products through different category labels.
+* Products will be sorted into different categories and users are be able to search for different products through different category labels.
